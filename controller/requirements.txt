@@ -1,0 +1,6 @@
+pygame==2.6.1
+
+
+
+Install the dependency using:
+python -m pip install -r requirements.txt
